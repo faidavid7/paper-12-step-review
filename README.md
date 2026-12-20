@@ -110,4 +110,4 @@ python check_review.py --pdf paper_annotated.pdf --md paper_review_zh.md --issue
 印出「全部通過」且 exit code 為 0 即通過；否則逐項列出錯誤。`check_review.py` 需與 `annotate_tools.py` 放在同一資料夾。
 
 ## 授權
-本專案採用 Apache License 2.0，詳見 [LICENSE](LICENSE)。
+本專案採用 MIT + NO CLAUDE License (MITNC-1.0)，詳見 [LICENSE](LICENSE)。
